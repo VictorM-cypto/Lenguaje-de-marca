@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset= "UTF-8" />
+<title>Formulario</title>
+</head>
+<body>
+<title>Formulario</title>
+</head>
+<body>
+<h1>Alta de usuario</h1>
+<from name="contacto" action="ejercicios_formularios_ud2.html" method="get" enctype="text/plain">
+<label for="alta-usuario">Usuario:</label><br />
+<input type="text" id="alta-usuario" name="usuario" placeholder="Ejemplo: ana12" required="required" maxlength="12" size="20" tittle="De 4 a 12 letras o números, sin espacios" /><br />
+
+<label for="alta-clave">Password:</label><br />
+<input type="password" id="alta-clave" name="clave" required="required" maxlength="10" title="Máximo 10 caracteres" /><br />
+
+<label for="alta-cp" >Codigo postal:</label><br />
+<input type="text" id="alta-cp" name="cp" placeholder="28001" required="required" maxlength="5" size="5" pattern="[0-9]{5}" title="Cinco dígitos, por ejemplo 28001" /><br />
+
+<input type="submit" name="BCrear" value="Crear cuenta" />
+<input type="reset" name="BBorrar" value="Borrar" />
+</body>
+</html>

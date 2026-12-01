@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset= "UTF-8" />
+<title>Formulario6</title>
+</head>
+<form name="formulario6" action="Formulario6.html" method="get" enctype="multipart/form-data" >
+<input name="idCurso" value="C-18" type="hidden" />
+<label for="nombre">Nombre:</label><br />
+<input name="idCurso" id="nombre" placeholder="Tu nombre" required="required" maxlength="40"  /><br />
+<label for="apellidos">Apellidos:</label><br />
+<input name="apellidos" id="apellidos" placeholder="Tu apellidos" required="required" maxlength="60" /><br />
+<label for="ins-clave">Contraseña de acceso:</label><br />
+<input type="password" id="ins-clave" name="clave" required="required" maxlength="12" /><br />
+<p>Turno:</p>
+<input type="radio" id="turno-mañana" name="turno" value />
+<p>Modulos</p>
+<input type="">
+<label for="provincia">Elige una provincia</label><br />
+<select name="provincias" id="provincia"><br />
+<option value="albacete">Albacete</option>
+<option value="alicante">Alicante</option>
+<option value="valencia"  selected="selected">Valencia</option>
+</select><br />
+<label for="nivel">Nivel (puedes elegir varios)</label><br />
+<select name="nivel" id="nivel" multiple="multiple" size="3" />
+<option value="español">Básico</option>
+<option value="ingles">Medio</option>
+<option value="frances">Avanzado</option>
+<label for="comentarios">Comentarios:</label><br />
+<textarea name="comentarios" type="text" id="comentarios" cols="40" rows="4"/><br />
+<label for="codiciones">Condiciones:</label><br />
+<textarea readonly="readonly" name="codiciones"  cols="30" rows="3" type="text" id="comentarios" placeholder="La plaza se queda confirmada cuando el servidor procvese el formulario." />
+<label for="codiciones">Justificante:</label><br />
+<input type="submit" name="BIncribir" value="Inscribirme" />
+<input type="reset" name="BReiniciar" value="Empezar de nuevo" />
+</form>
+</body>
+</html>

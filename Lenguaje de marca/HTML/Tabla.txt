@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<body>
+
+<table>
+<caption>Componentes de un ordenador</caption>
+<tr>
+<th> Componente </th>
+<th> Función </th>
+<td> Tipo </td>
+</tr>
+<tr>
+<td> Elemento 1-C </td>
+<td> Elemento 1-D </td>
+</tr>
+</table>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset= "UTF-8" />
+<title>Provincias</title>
+</head>
+<body>
+<form name="provincias" action="Formulario5.html" method="get">
+<label for="provincia">Elige una provincia</label><br />
+<select name="provincias" id="provincia"><br />
+<option value="albacete">Albacete</option>
+<option value="alicante" selected="selected">Alicante</option>
+<option value="valencia">Valencia</option>
+</select>
+</form>
+<form>
+<label for="idiomas">Idiomas</label><br />
+<select name="idiomas" id="idiomas" multiple="multiple" size="4"><br />
+<option value="español">Español</option>
+<option value="ingles">Inglés</option>
+<option value="frances">Francés</option>
+<option value="aleman">Alemán</option>
+</select>
+</form>
+<form>
+<label for="observaciones">Observaciones</label><br />
+<textarea name="observaciones" cols="30" rows="4" type="text" id="observaciones" placeholder="Escribe aquí un comentario." /><br />
+<label for="normas">Normas</label><br />
+<textarea readonly="readonly" name="normas"  cols="30" rows="3"type="text" id="normas" placeholder="La inscripción no se puede anular el mismo día del examen." />
+<input type="submit" name="Bguardar" value="Guardar preferencias" />
+</form>
+</body>
+</html>
